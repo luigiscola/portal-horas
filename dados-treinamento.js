@@ -39,7 +39,7 @@ window.dadosTreinamento = [
   { produto: "OpManagerNexus Cloud", edicao: "Professional", horas: 16, caminho: "OpManagerNexus/Escopo de Treinamento - OpManagerNexus - Cloud Professional Edition.docx" },
   { produto: "OpManagerNexus On-Premise", edicao: " Professional", horas: 16, caminho: "OpManagerNexus/Escopo de Treinamento - OpManagerNexus - On-Premise Professional Edition_.docx" },
 
-  { produto: "OpManager MSP", edicao: "-", horas: 20, caminho: "OpManager MSP/Escopo de Treinamento - OPManager - MSP Edition_.docx" },
+  { produto: "OpManagerNexus MSP", edicao: "-", horas: 20, caminho: "OpManagerNexus/Escopo Treinamento - OPManager Nexus - MSP.docx" },
 
   { produto: "Applications Manager", edicao: "Professional", horas: 14, caminho: "Applications Manager/Applications Manager - Professional.docx" },
   { produto: "Applications Manager", edicao: "Enterprise", horas: 16, caminho: "Applications Manager/Escopo de Treinamento - Application Manager - Enterprise Edition.docx" },
